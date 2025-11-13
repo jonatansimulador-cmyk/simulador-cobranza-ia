@@ -1,0 +1,14 @@
+{
+  "name": "ai-debt-collection-simulator",
+  "version": "1.0.0",
+  "description": "An AI-powered voice simulator for training debt collection agents.",
+  "dependencies": {
+    "ai": "^3.2.36",
+    "openai": "^4.52.7",
+    "openai-edge": "^1.2.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "AI Debt Collection Simulator",
+  "description": "An advanced training tool for debt collection agents, featuring a realistic AI-powered client simulation. Agents can practice their negotiation skills in a controlled environment, receive instant, detailed feedback on their performance, and improve their strategies for handling difficult conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
